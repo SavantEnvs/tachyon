@@ -1,0 +1,11 @@
+project: savantenvs/tachyon
+target: circom_r1cs_fuzzer
+
+cmds:
+  - cmd: /mayhem/circom_r1cs_fuzzer -malloc_limit_mb=256
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/circom_r1cs_fuzzer/testsuite

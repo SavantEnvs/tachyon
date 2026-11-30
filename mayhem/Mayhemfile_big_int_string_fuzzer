@@ -1,0 +1,11 @@
+project: savantenvs/tachyon
+target: big_int_string_fuzzer
+
+cmds:
+  - cmd: /mayhem/big_int_string_fuzzer
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/big_int_string_fuzzer/testsuite

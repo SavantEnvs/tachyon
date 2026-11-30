@@ -1,0 +1,11 @@
+project: savantenvs/tachyon
+target: binary_merkle_tree_fuzzer
+
+cmds:
+  - cmd: /mayhem/binary_merkle_tree_fuzzer
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/binary_merkle_tree_fuzzer/testsuite
